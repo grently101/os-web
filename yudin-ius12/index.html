@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Юдин Виктор Юрьевич">
+  <meta name="keywords" content="HTML, веб-страница, теги, head, body">
+  <meta name="description"
+        content="Как устроена HTML-страница. Пример с title, h1 и p.">
+  <title>Главная — Основы HTML</title>
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/text.css">
+  <link rel="stylesheet" href="css/images.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<div class="page" id="top">
+  <header>
+    <div class="logo">
+      <a href="index.html">Основы HTML</a>
+      <div>Блог о веб-технологиях</div>
+    </div>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="article.html">Статья</a></li>
+    </ul>
+  </nav>
+  <div class="columns">
+    <article id="post">
+      <h1>Структура HTML-документа</h1>
+      <p class="date">Виктор Юдин, 13 декабря 2026 г.</p>
+      <p>Почему надпись на вкладке браузера отличается от заголовка
+        на самой странице? Разберём на примере «Привет, мир!»,
+        где в HTML задаётся каждая из них.</p>
+      <h2>Что увидит читатель</h2>
+      <ul class="examples">
+        <li>На вкладке браузера — «Первая страница».</li>
+        <li>В начале документа — «Привет, мир!».</li>
+        <li>Под заголовком — «Мой первый абзац.»</li>
+      </ul>
+      <p>Откройте <a href="article.html#example">пример разметки</a>,
+        чтобы найти эти строки в коде.</p>
+      <div class="links">
+        Рубрика <a href="#topics">HTML</a> &nbsp;
+        <a href="article.html">Читать далее</a> &nbsp;
+        <a href="article.html#comment">1 комментарий</a>
+      </div>
+    </article>
+    <aside>
+      <h2><label for="query">Поиск</label></h2>
+      <form onsubmit="return searchPost()">
+        <input type="text" id="query" size="10" required>
+        <input type="submit" value="Искать">
+      </form>
+      <div id="result"></div>
+      <h2>Свежие записи</h2>
+      <a href="article.html">Структура HTML-документа</a>
+      <h2>Свежие комментарии</h2>
+      <a href="article.html#comment">Виктор Юдин о теге title</a>
+      <h2>Архивы</h2>
+      <a href="index.html#post">Декабрь 2026</a>
+      <h2 id="topics">Рубрики</h2>
+      <ul>
+        <li><a href="article.html#head">Служебная часть</a></li>
+        <li><a href="article.html#body">Содержимое страницы</a></li>
+        <li><a href="article.html#example">Пример разметки</a></li>
+      </ul>
+      <h2>Навигация</h2>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="#top">В начало страницы</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>Юдин Виктор Юрьевич, АСУ-25</footer>
+</div>
+<script src="search.js"></script>
+</body>
+</html>

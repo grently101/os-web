@@ -1,0 +1,17 @@
+body {
+  background: #101126 linear-gradient(#101126 50px, #364c85 330px,
+              #101126 660px) no-repeat;
+}
+/* В шапке показываем верхнюю часть шаблона варианта 6. */
+header {
+  background: url("../img/06.jpg") 50.3% top no-repeat;
+  background-size: 167.56% auto;
+}
+.logo { background: linear-gradient(90deg, #fffcf3 81%, transparent); }
+nav, footer { background: linear-gradient(#5b5b5b, #080808); }
+aside {
+  background: linear-gradient(#333, #696969 45px, black 122px);
+  border-top: 4px solid #e34b05;
+}
+.links { background: #191919; }
+pre { background: #edf0f7; border-left: 3px solid #364c85; }

@@ -1,0 +1,15 @@
+ul { list-style: none; margin: 0; padding: 0; }
+nav li { display: inline; margin: 0 2%; }
+nav a { display: inline-block; padding: 10px 6px; font-weight: bold; color: white; }
+aside li { margin-bottom: 3px; }
+.examples { list-style: disc; margin: 8px 0 16px 22px; }
+article a { color: #233e82; }
+.links a, aside a { display: inline-block; padding: 4px 0; }
+@media (max-width: 760px) {
+  input { min-height: 44px; }
+  aside a, .links a { padding: 10px 0; }
+}
+aside a { color: #ddd; }
+.links a, nav a:hover, aside a:hover { color: #ffda55; }
+.links a:hover { color: white; }
+.logo a { text-decoration: none; color: #111328; }

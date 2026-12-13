@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Юдин Виктор Юрьевич">
+  <meta name="keywords" content="HTML, веб-страница, теги, head, body">
+  <meta name="description"
+        content="Как устроена HTML-страница. Пример с title, h1 и p.">
+  <title>Структура HTML-документа — Основы HTML</title>
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/text.css">
+  <link rel="stylesheet" href="css/images.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<div class="page" id="top">
+  <header>
+    <div class="logo">
+      <a href="index.html">Основы HTML</a>
+      <div>Блог о веб-технологиях</div>
+    </div>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="article.html">Статья</a></li>
+    </ul>
+  </nav>
+  <div class="columns">
+    <article id="post">
+      <h1>Структура HTML-документа</h1>
+      <p class="date">Виктор Юдин, 13 декабря 2026 г.</p>
+      <p>В файле HTML есть два основных раздела. Заголовок вкладки
+        задают в первом, а заголовок статьи помещают во втором.</p>
+      <h2 id="head">Служебная часть</h2>
+      <p>Внутри <b>head</b> размещают название документа
+        (<b>title</b>), сведения о кодировке и ссылки на файлы стилей.</p>
+      <h2 id="body">Содержимое страницы</h2>
+      <p>Внутри <b>body</b> располагают видимые элементы страницы.
+        Тег <b>h1</b> обозначает заголовок первого уровня,
+        а тег <b>p</b> выделяет абзац.</p>
+      <h2 id="example">Пример разметки</h2>
+      <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;Первая страница&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Привет, мир!&lt;/h1&gt;
+    &lt;p&gt;Мой первый абзац.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+      <p>Сохраните пример в файле с расширением .html и откройте
+        его в браузере. На вкладке появится «Первая страница»,
+        а над абзацем вы увидите «Привет, мир!».</p>
+      <div class="links"><a href="index.html">Вернуться на главную</a></div>
+      <h2 id="comment">Комментарий</h2>
+      <p><b>Виктор Юдин.</b> Если изменить только текст в title,
+        заголовок над абзацем останется прежним.</p>
+    </article>
+    <aside>
+      <h2><label for="query">Поиск</label></h2>
+      <form onsubmit="return searchPost()">
+        <input type="text" id="query" size="10" required>
+        <input type="submit" value="Искать">
+      </form>
+      <div id="result"></div>
+      <h2>Свежие записи</h2>
+      <a href="article.html">Структура HTML-документа</a>
+      <h2>Свежие комментарии</h2>
+      <a href="article.html#comment">Виктор Юдин о теге title</a>
+      <h2>Архивы</h2>
+      <a href="index.html#post">Декабрь 2026</a>
+      <h2 id="topics">Рубрики</h2>
+      <ul>
+        <li><a href="article.html#head">Служебная часть</a></li>
+        <li><a href="article.html#body">Содержимое страницы</a></li>
+        <li><a href="article.html#example">Пример разметки</a></li>
+      </ul>
+      <h2>Навигация</h2>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="#top">В начало страницы</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>Юдин Виктор Юрьевич, АСУ-25</footer>
+</div>
+<script src="search.js"></script>
+</body>
+</html>

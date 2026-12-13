@@ -1,0 +1,20 @@
+body { font: 16px/1.55 Verdana, Arial, sans-serif; color: #191919; overflow-wrap: break-word; }
+.logo { color: #111328; font: bold 13px/1.25 Georgia, serif; }
+.logo a { font: bold 26px Arial, sans-serif; }
+nav, footer { text-align: center; }
+h1 { margin: 0; font-size: 22px; }
+h2 { font-size: 18px; margin: 20px 0 6px; }
+.date { margin: 0; font-size: 14px; }
+.links, aside { color: white; font-size: 14px; }
+aside h2 { font-size: 16px; padding-bottom: 5px;
+           border-bottom: 1px solid #aaa; }
+footer { color: white; font-size: 14px; }
+@media (max-width: 760px) {
+  .logo { font-size: 11px; }
+  .logo a { font-size: 18px; }
+}
+@media (max-width: 440px) {
+  .logo { font-size: 11px; }
+  .logo a { font-size: 15px; }
+  pre { font-size: 14px; }
+}

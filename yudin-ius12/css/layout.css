@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; }
+.page { width: 96%; max-width: 960px; margin: auto; }
+header { height: 0; padding-bottom: 22%; }
+.logo { float: left; width: 38%; margin: 10% 0 0 8%; padding: 1.5% 3% 3.5%; }
+nav { clear: both; padding: 0; border-bottom: 4px solid #999; }
+.columns { background: white; padding: 2.4%; overflow: hidden; }
+article { float: left; width: 64%; }
+aside { float: right; width: 30%; padding: 0 3% 3%; }
+footer { clear: both; padding: 20px; border-bottom: 2px solid #ccc; }
+.links, pre { padding: 9px; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+form { display: flex; }
+input { font-size: 16px; padding: 6px; min-width: 0; }
+input[type=submit] { cursor: pointer; }
+#result { margin-top: 6px; }
+#query { width: 60%; flex: 1; }
+@media (max-width: 760px) {
+  article, aside { float: none; width: 100%; }
+  aside { margin-top: 20px; padding: 0 5% 5%; }
+  .columns { padding: 4%; }
+  .logo { width: 49%; margin-top: 9%; padding-bottom: 5%; }
+}
+@media (max-width: 500px) { .logo { padding-bottom: 4%; } }
+@media (max-width: 380px) { .logo { padding-bottom: 2%; width: 56%; } }
