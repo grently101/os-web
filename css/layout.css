@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; }
+.site { width: 96%; max-width: 1040px; margin: auto; }
+header { height: 0; padding-bottom: 22%; }
+.brand { float: left; width: 45%; margin: 9% 0 0 7%; padding: 1.3% 3% 3%; }
+.columns { display: flex; justify-content: space-between; padding: 2.5%; }
+article { width: 66%; min-width: 0; padding: 0 1.5% 1% 0; }
+aside { width: 30%; padding: 0 2.2% 2%; }
+footer { padding: 17px 4%; text-align: center; }
+form { margin: 1em 0; }
+.find { display: flex; flex-wrap: wrap; }
+.find input { width: 50%; min-width: 0; flex: 1; }
+input, button, select { font: inherit; padding: 9px; max-width: 100%; }
+fieldset { margin: 0 0 14px; padding: 12px; min-width: 0; }
+fieldset label { display: block; padding: 7px; }
+.sample { padding: 15px 20px; margin: 16px 0; }
+@media (max-width: 780px) {
+  .columns { display: block; padding: 4%; }
+  article, aside { width: 100%; }
+  aside { margin-top: 20px; padding: 1% 5% 4%; }
+  .brand { width: 65%; }
+  input, button, select { min-height: 44px; }
+  input[type=radio] { min-height: 0; }
+}
+@media (max-width: 520px) {
+  .site { width: 100%; }
+  .brand { margin: 6% 0 0 5%; }
+  .brand { width: 60%; }
+  .sample { padding: 12px; }
+}
+@media print {
+  .site, article { width: 100%; }
+  header, nav, aside, footer, button, .next { display: none; }
+  .columns { display: block; padding: 0; }
+}
+
+nav { clear: both; }

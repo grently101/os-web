@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://grently101.github.io/os-web/sitemap.xml

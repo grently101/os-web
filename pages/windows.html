@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows и веб-сервер IIS | ОС и веб</title>
+<meta name="author" content="Юдин Виктор Юрьевич">
+<meta name="description" content="Как связаны Windows NT и IIS, где находится hosts и что делает браузер.">
+<meta name="keywords" content="Windows NT, IIS, файл hosts">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/text.css">
+<link rel="stylesheet" href="../css/images.css">
+<link rel="stylesheet" href="../css/menu.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+<div class="site" id="top">
+<header><a class="brand" href="../index.html">ОС и веб
+<span>Windows и UNIX</span></a></header>
+<nav><ul>
+<li><a href="../index.html">Главная</a></li>
+<li><a class="active" aria-current="page" href="windows.html">Windows</a></li>
+<li><a href="unix.html">UNIX</a></li>
+<li><a href="test.html">Самопроверка</a></li>
+</ul></nav>
+<div class="columns">
+<article>
+<div class="kicker">Раздел 1 из 2</div>
+<h1>Windows и веб-сервер IIS</h1>
+<img class="illustration" src="../img/windows.jpg" width="1280" height="640"
+     alt="Компьютер с Windows и подключённый к нему сервер">
+<p>В лекции о Всемирной паутине встречаются три названия Microsoft —
+Windows NT, Internet Explorer и IIS. У каждого своя роль в работе сайта.</p>
+<h2>На компьютере читателя</h2>
+<p>Windows — семейство операционных систем. В качестве исторического
+примера браузера для Windows в лекции приведён Internet Explorer.
+Именно браузер запрашивает документ, читает разметку HTML
+и показывает пользователю содержимое страницы.</p>
+<h2>На стороне сервера</h2>
+<p>IIS — набор интернет-служб для систем семейства Windows NT.
+Один из его компонентов — веб-сервер. Проследим путь запроса.</p>
+<ol>
+<li>Читатель нажимает ссылку. Браузер отправляет запрос по HTTP.</li>
+<li>Веб-сервер ищет документ в каталоге сайта.</li>
+<li>Браузер получает содержимое документа или сообщение об ошибке.</li>
+</ol>
+<h2 id="hosts">Локальный файл hosts</h2>
+<p>Имя узла проще запомнить, чем числовой адрес. В файле hosts
+можно хранить соответствия между именами и адресами.
+В лекции приведён такой пример пути в Windows.</p>
+<pre class="sample">C:\Windows\System32\drivers\etc\hosts</pre>
+<p>Двоеточие отделяет букву диска, а обратная косая черта разделяет
+части пути. Сравните эту запись с <a href="unix.html">примером UNIX</a>.</p>
+<p class="next">Далее &nbsp; <a href="unix.html">UNIX</a></p>
+</article>
+<aside>
+<h2><label for="query">Поиск по темам</label></h2>
+<form class="find" onsubmit="return findTopic()">
+<input id="query" type="text" placeholder="Например, DNS" required>
+<button type="submit">Найти</button>
+</form>
+<div id="found" aria-live="polite"></div>
+<h2>Материалы</h2>
+<ul>
+<li><a id="win" href="windows.html">Windows и IIS</a></li>
+<li><a id="unix" href="unix.html">UNIX и Apache</a></li>
+<li><a id="quiz" href="test.html">Проверить знания</a></li>
+</ul>
+<h2>Быстрые ссылки</h2>
+<ul>
+<li><a href="windows.html#hosts">Путь к hosts</a></li>
+<li><a href="unix.html#case">Регистр букв</a></li>
+<li><a id="home" href="../index.html#map">Карта сайта</a></li>
+</ul>
+<h2>Об авторе</h2>
+<p>Виктор Юдин<br>Группа АСУ-25</p>
+</aside>
+</div>
+<footer>Юдин Виктор Юрьевич, АСУ-25 &nbsp; <a href="#top">Наверх</a></footer>
+</div>
+</body>
+</html>

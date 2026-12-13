@@ -1,0 +1,23 @@
+body { font: 16px/1.55 Arial, sans-serif; color: #242735; }
+.site { overflow-wrap: anywhere; }
+.brand { color: #10152a; font: bold 32px/1.15 Georgia, serif; }
+.brand span { display: block; font: bold 15px/1.5 Arial, sans-serif; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
+h1 { margin: 6px 0 14px; font-size: 32px; }
+h2 { font-size: 22px; margin: 26px 0 8px; }
+p { margin: 8px 0 15px; }
+.kicker { font: bold 14px Arial; color: #82400a; }
+aside { color: white; font-size: 15px; }
+aside h2 { font: bold 17px Arial; padding-bottom: 7px; }
+footer { font-size: 14px; color: white; }
+code, pre { font: 15px/1.5 Consolas, monospace; white-space: pre-wrap; }
+legend, .result { font-weight: bold; }
+@media (max-width: 780px) {
+  .brand, h1 { font-size: 26px; }
+  aside { font-size: 16px; }
+}
+@media (max-width: 520px) {
+  .brand { font-size: 20px; }
+  .brand span { font-size: 12px; }
+  h1 { font-size: 24px; }
+}

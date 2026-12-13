@@ -1,0 +1,39 @@
+body {
+  background: #101126 linear-gradient(#101126 4%, #364c85 36%,
+              #101126 80%) no-repeat;
+}
+header {
+  position: relative;
+  background: #101126 url("../img/bg_sky.jpg") 50.3% top no-repeat;
+  background-size: 167.56% auto;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../img/bg_sky.jpg") 67% 6% / 275% auto no-repeat;
+  mask-image: radial-gradient(ellipse 22% 49% at 23% 73%, black 69%, transparent);
+  pointer-events: none;
+}
+.brand {
+  position: relative;
+  background: transparent;
+  text-shadow: 0 1px 3px white, 0 0 7px white;
+}
+.illustration { display: block; width: 100%; height: auto; margin: 14px 0 18px; }
+nav, footer { background: linear-gradient(#494949, #080808); }
+.columns { background: white; }
+aside {
+  background: linear-gradient(#393939, #555 54px, #080808 158px);
+  border-top: 4px solid #e34b05;
+}
+aside h2 { border-bottom: 1px solid #888; }
+.sample { background: #edf2fb; border-left: 4px solid #364c85; }
+fieldset, input, select { border: 1px solid #98a3b4; }
+button { color: white; background: #263d75; border: 1px solid #263d75; }
+button:hover { background: #152453; }
+aside button { color: #111; background: #ffda55; border-color: #ffda55; }
+aside button:hover { background: #fff1ae; }
+
+@media print { body { background: white; } }

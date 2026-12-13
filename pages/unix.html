@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNIX и имена файлов | ОС и веб</title>
+<meta name="author" content="Юдин Виктор Юрьевич">
+<meta name="description" content="Как записать путь к hosts в UNIX и почему регистр важен для ссылок на сервере Apache.">
+<meta name="keywords" content="UNIX, Apache, регистр символов">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/text.css">
+<link rel="stylesheet" href="../css/images.css">
+<link rel="stylesheet" href="../css/menu.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+<div class="site" id="top">
+<header><a class="brand" href="../index.html">ОС и веб
+<span>Windows и UNIX</span></a></header>
+<nav><ul>
+<li><a href="../index.html">Главная</a></li>
+<li><a href="windows.html">Windows</a></li>
+<li><a class="active" aria-current="page" href="unix.html">UNIX</a></li>
+<li><a href="test.html">Самопроверка</a></li>
+</ul></nav>
+<div class="columns">
+<article>
+<div class="kicker">Раздел 2 из 2</div>
+<h1>UNIX и имена файлов</h1>
+<img class="illustration" src="../img/unix.jpg" width="1280" height="640"
+     alt="Терминал UNIX и схема вложенных каталогов">
+<p>Для одного и того же файла путь в UNIX записывается иначе, чем в
+Windows. Отличие хорошо видно на примере локального файла hosts.</p>
+<h2>От корневого каталога к файлу</h2>
+<pre class="sample">/etc/hosts</pre>
+<p>Начальная косая черта обозначает корневой каталог. Затем идёт
+каталог <code>etc</code> и имя файла <code>hosts</code>.
+В примере <a href="windows.html#hosts">для Windows</a> путь начинается
+с буквы диска, а разделители наклонены в другую сторону.</p>
+<h2>Зачем понадобилась DNS</h2>
+<p>Пока узлов было мало, список соответствий имён и адресов
+можно было хранить на каждом компьютере. С ростом сети обновлять
+такие копии становилось всё сложнее. Служба DNS позволяет
+найти адрес по имени узла.</p>
+<h2 id="case">Почему может пропасть рисунок</h2>
+<p>На сервере Apache в среде UNIX имена могут различаться регистром.
+Представьте, что в каталоге лежит <code>sky.jpg</code>,
+а автор страницы сослался на <code>Sky.jpg</code>.</p>
+<ul>
+<li>Сравните первую букву имени в ссылке и в каталоге.</li>
+<li>Запишите оба имени одинаково, например <code>sky.jpg</code>.</li>
+<li>Проверьте ссылку после публикации сайта.</li>
+</ul>
+<p>Путь к файлу в системе и адрес ресурса в браузере выполняют разные
+задачи. В ссылках этого сайта используются прямые косые черты.</p>
+<p class="next">Далее &nbsp; <a href="test.html">Самопроверка</a></p>
+</article>
+<aside>
+<h2><label for="query">Поиск по темам</label></h2>
+<form class="find" onsubmit="return findTopic()">
+<input id="query" type="text" placeholder="Например, DNS" required>
+<button type="submit">Найти</button>
+</form>
+<div id="found" aria-live="polite"></div>
+<h2>Материалы</h2>
+<ul>
+<li><a id="win" href="windows.html">Windows и IIS</a></li>
+<li><a id="unix" href="unix.html">UNIX и Apache</a></li>
+<li><a id="quiz" href="test.html">Проверить знания</a></li>
+</ul>
+<h2>Быстрые ссылки</h2>
+<ul>
+<li><a href="windows.html#hosts">Путь к hosts</a></li>
+<li><a href="unix.html#case">Регистр букв</a></li>
+<li><a id="home" href="../index.html#map">Карта сайта</a></li>
+</ul>
+<h2>Об авторе</h2>
+<p>Виктор Юдин<br>Группа АСУ-25</p>
+</aside>
+</div>
+<footer>Юдин Виктор Юрьевич, АСУ-25 &nbsp; <a href="#top">Наверх</a></footer>
+</div>
+</body>
+</html>

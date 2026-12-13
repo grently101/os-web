@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тест по операционным системам | ОС и веб</title>
+<meta name="author" content="Юдин Виктор Юрьевич">
+<meta name="description" content="Три вопроса об операционных системах, именах файлов и работе браузера с разбором ответов.">
+<meta name="keywords" content="тест по ОС, Windows, UNIX, HTTP">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/text.css">
+<link rel="stylesheet" href="../css/images.css">
+<link rel="stylesheet" href="../css/menu.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+<div class="site" id="top">
+<header><a class="brand" href="../index.html">ОС и веб
+<span>Windows и UNIX</span></a></header>
+<nav><ul>
+<li><a href="../index.html">Главная</a></li>
+<li><a href="windows.html">Windows</a></li>
+<li><a href="unix.html">UNIX</a></li>
+<li><a class="active" aria-current="page" href="test.html">Самопроверка</a></li>
+</ul></nav>
+<div class="columns">
+<article>
+<div class="kicker">Практикум</div>
+<h1>Тест по операционным системам</h1>
+<p>Выберите по одному ответу в каждой группе. После проверки можно
+исправить ответ и повторить попытку.</p>
+<form id="test" onsubmit="return checkTest()" onreset="clearTest()">
+<fieldset><legend>1. Какая программа показывает HTML-страницу читателю?</legend>
+<label><input type="radio" name="q1" value="0" required> Веб-сервер</label>
+<label><input type="radio" name="q1" value="1" required> Браузер</label>
+<label><input type="radio" name="q1" value="2" required> Служба DNS</label>
+<div id="tip1" class="result"></div></fieldset>
+<fieldset><legend>2. Где находится файл hosts в примере для UNIX?</legend>
+<label><input type="radio" name="q2" value="0" required> /etc/hosts</label>
+<label><input type="radio" name="q2" value="1" required> index.html</label>
+<label><input type="radio" name="q2" value="2" required> /img/sky.jpg</label>
+<div id="tip2" class="result"></div></fieldset>
+<fieldset><legend>3. Как записать ссылку на файл sky.jpg с учётом регистра?</legend>
+<label><input type="radio" name="q3" value="0" required> Sky.jpg</label>
+<label><input type="radio" name="q3" value="1" required> sky.JPG</label>
+<label><input type="radio" name="q3" value="2" required> sky.jpg</label>
+<div id="tip3" class="result"></div></fieldset>
+<button type="submit">Проверить</button>
+<button type="reset">Сбросить</button>
+<p id="score" class="result" aria-live="polite"></p>
+</form>
+<p>Для повторения откройте материалы о <a href="windows.html">Windows</a>
+и о <a href="unix.html">UNIX</a>.</p>
+<p class="next">Далее &nbsp; <a href="../index.html">Главная</a></p>
+</article>
+<aside>
+<h2><label for="query">Поиск по темам</label></h2>
+<form class="find" onsubmit="return findTopic()">
+<input id="query" type="text" placeholder="Например, DNS" required>
+<button type="submit">Найти</button>
+</form>
+<div id="found" aria-live="polite"></div>
+<h2>Материалы</h2>
+<ul>
+<li><a id="win" href="windows.html">Windows и IIS</a></li>
+<li><a id="unix" href="unix.html">UNIX и Apache</a></li>
+<li><a id="quiz" href="test.html">Проверить знания</a></li>
+</ul>
+<h2>Быстрые ссылки</h2>
+<ul>
+<li><a href="windows.html#hosts">Путь к hosts</a></li>
+<li><a href="unix.html#case">Регистр букв</a></li>
+<li><a id="home" href="../index.html#map">Карта сайта</a></li>
+</ul>
+<h2>Об авторе</h2>
+<p>Виктор Юдин<br>Группа АСУ-25</p>
+</aside>
+</div>
+<footer>Юдин Виктор Юрьевич, АСУ-25 &nbsp; <a href="#top">Наверх</a></footer>
+</div>
+</body>
+</html>
