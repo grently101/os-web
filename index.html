@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Операционные системы и веб | ОС и веб</title>
+<meta name="author" content="Юдин Виктор Юрьевич">
+<meta name="description" content="Чем операционная система отличается от браузера и сервера. Пример для Windows и UNIX.">
+<meta name="keywords" content="операционные системы, браузер, веб-сервер">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/text.css">
+<link rel="stylesheet" href="css/images.css">
+<link rel="stylesheet" href="css/menu.css">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<div class="site" id="top">
+<header><a class="brand" href="index.html">ОС и веб
+<span>Windows и UNIX</span></a></header>
+<nav><ul>
+<li><a class="active" aria-current="page" href="index.html">Главная</a></li>
+<li><a href="pages/windows.html">Windows</a></li>
+<li><a href="pages/unix.html">UNIX</a></li>
+<li><a href="pages/test.html">Самопроверка</a></li>
+</ul></nav>
+<div class="columns">
+<article>
+<div class="kicker">Учебный блог</div>
+<h1>Операционные системы и веб</h1>
+<p>Когда вы открываете сайт, браузер запрашивает страницу, а веб-сервер
+отправляет её в ответ. Обе программы работают в среде операционной системы.
+На компьютере читателя и на сервере могут стоять разные системы.</p>
+<h2>Кто за что отвечает</h2>
+<ul>
+<li><b>Операционная система</b> даёт программам среду для работы с файлами.
+Примеры из курса — Windows и UNIX.</li>
+<li><b>Браузер</b> отправляет запрос и показывает ответ на экране.</li>
+<li><b>Веб-сервер</b> ищет запрошенный документ и возвращает его
+или сообщает об ошибке.</li>
+</ul>
+<div class="sample">
+<label for="os"><b>Где находится файл hosts?</b></label>
+<p>Выберите систему и сравните запись пути.</p>
+<select id="os" onchange="showPath()">
+<option>Windows</option><option>UNIX</option>
+</select>
+<p><code id="path" aria-live="polite">C:\Windows\System32\drivers\etc\hosts</code></p>
+</div>
+<h2 id="map">Карта сайта</h2>
+<ol>
+<li><a href="pages/windows.html">Windows</a> — браузер и службы IIS.</li>
+<li><a href="pages/unix.html">UNIX</a> — пути и регистр букв.</li>
+<li><a href="pages/test.html">Самопроверка</a> — три вопроса с пояснениями.</li>
+</ol>
+<p class="next">Далее &nbsp; <a href="pages/windows.html">Windows</a></p>
+</article>
+<aside>
+<h2><label for="query">Поиск по темам</label></h2>
+<form class="find" onsubmit="return findTopic()">
+<input id="query" type="text" placeholder="Например, DNS" required>
+<button type="submit">Найти</button>
+</form>
+<div id="found" aria-live="polite"></div>
+<h2>Материалы</h2>
+<ul>
+<li><a id="win" href="pages/windows.html">Windows и IIS</a></li>
+<li><a id="unix" href="pages/unix.html">UNIX и Apache</a></li>
+<li><a id="quiz" href="pages/test.html">Проверить знания</a></li>
+</ul>
+<h2>Быстрые ссылки</h2>
+<ul>
+<li><a href="pages/windows.html#hosts">Путь к hosts</a></li>
+<li><a href="pages/unix.html#case">Регистр букв</a></li>
+<li><a id="home" href="index.html#map">Карта сайта</a></li>
+</ul>
+<h2>Об авторе</h2>
+<p>Виктор Юдин<br>Группа АСУ-25</p>
+</aside>
+</div>
+<footer>Юдин Виктор Юрьевич, АСУ-25 &nbsp; <a href="#top">Наверх</a></footer>
+</div>
+</body>
+</html>
