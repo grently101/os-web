@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  background: #ede9d9;
+  color: black;
+  font: 18px/1.26 "Times New Roman", serif;
+}
+div { padding: 24px 3%; overflow: auto; }
+table {
+  border-collapse: collapse;
+  width: 100%; max-width: 620px;
+  margin: auto;
+  border: 3px solid;
+  background: white;
+}
+caption { padding-bottom: 14px; font: bold 20px Verdana, sans-serif; }
+.dates { width: 22%; border-right: 1px solid; }
+.sums { width: 21%; border-left: 2px dotted; }
+th, td { padding: 1px 9px; text-align: left; white-space: nowrap; }
+thead, tbody { border-bottom: 2px solid; }
+tbody th, tfoot th, thead th:last-child { font-weight: normal; }
+tbody th.city, tfoot th { font-weight: bold; }
+.subtotal { border-top: 2px dotted; background: #c0c0c0; }
+tfoot { background: aqua; }
+tfoot td:last-child { font-weight: bold; }
+@media (max-width: 560px) {
+  body { font-size: 12px; }
+  caption { font-size: 16px; }
+  th, td { padding: 2px 3px; }
+}

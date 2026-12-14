@@ -22,6 +22,18 @@ function findTopic() {
   match("unix", "unix юникс apache hosts dns регистр файл путь сервер " +
        "каталог имя рисунок", "UNIX и Apache");
   match("quiz", "тест практика самопроверка знания", "Самопроверка");
+  var labs = document.querySelectorAll(".labs a");
+  for (var i = 0; i < labs.length; i++) {
+    var link = labs[i];
+    var num = link.querySelector("span").textContent;
+    var words = ("лабораторная работа " + num + " лабораторная " + num.slice(2) +
+                 " лаба " + num.slice(2) + " лр" + num.slice(2) +
+                 " лр " + num.slice(2) + " " + link.getAttribute("data-words"));
+    if (q && words.indexOf(q) >= 0) {
+      result += '<a href="' + link.getAttribute("href") + '">' +
+                link.textContent + '</a><br>';
+    }
+  }
   byId("found").innerHTML = result || (q ? "Тем не найдено." : "Введите слово.");
   return false;
 }

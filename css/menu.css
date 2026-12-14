@@ -19,3 +19,20 @@ article li { margin-bottom: 8px; }
   nav a { padding: 11px 3px; font-size: 15px; }
   aside a { padding: 10px 0; }
 }
+.labs a {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  gap: 8px;
+  line-height: 1.35;
+}
+.labs span {
+  flex: 0 0 2.2em;
+  color: #ffda55;
+  font-weight: bold;
+  white-space: nowrap;
+}
+.labs a:focus-visible { outline: 2px solid #ffda55; outline-offset: 2px; }
+@media (max-width: 780px) {
+  .labs a { min-height: 44px; }
+}

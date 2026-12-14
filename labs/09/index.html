@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Основы JavaScript. Вариант 6</title>
+  <style>
+    body { font: 16px/1.5 Arial, sans-serif; color: #172f49;
+           background: #eef2f6; max-width: 800px; margin: 24px auto; }
+    header, section { padding: 14px 4%; }
+    section { background: white; margin-bottom: 16px; }
+    h1, h2 { margin: 0 0 10px; }
+    h2 { font-size: 21px; }
+    p { overflow-wrap: anywhere; }
+    .hint { color: #435b72; font-size: 15px; }
+    #answer { font-variant-numeric: tabular-nums; }
+    div { overflow: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 5px 8px; border: 1px solid #becdd7; text-align: right; }
+    th { background: #e4eff5; }
+    .formula { font: 21px Georgia, serif; }
+    #phrase { font-weight: bold; }
+  </style>
+  <link rel="stylesheet" href="../../css/labs.css">
+</head>
+<body onload="student()">
+  <a lang="ru" class="back-course" href="../../index.html#labs">← К лабораторным работам</a>
+  <header>
+    Лабораторная работа № 9. Вариант 6
+    <h1>Основы JavaScript</h1>
+    Юдин Виктор Юрьевич, АСУ-25
+  </header>
+  <section>
+    <h2>1. Сведения о студенте</h2>
+    <script>
+      document.write("На сегодня &lt;дата&gt; я прожил (прожила) ");
+      document.write("&lt;число&gt; дней и с начала пары прошло ");
+      document.write("&lt;число&gt; минут.");
+    </script>
+    <p class="hint">Чтобы ввести данные заново, обновите страницу.</p>
+    <p id="data"></p>
+    <p id="phrase"></p>
+  </section>
+  <section>
+    <h2>2. Вычисление экспоненты</h2>
+    <p class="formula">e<sup>x</sup> = 1 + x/1! + x²/2! + … +
+      x<sup>n</sup>/n! + …, &nbsp; x &isin; R</p>
+    <p>После ввода сведений о студенте укажите число x и номер
+      последнего члена n. Программа сравнит сумму с Math.exp(x).</p>
+    <p class="hint">Для отмены расчёта нажмите «Отмена» в окне ввода.</p>
+    <p id="answer"></p>
+    <div id="steps"></div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
